@@ -1,0 +1,6 @@
+1. Build the project:  dotnet build
+2. Open "Developer Command Prompt for Visual Studio" (Windows).
+3. Go to bin\Debug\net8.0 and run:  ildasm S02_Q1_ILDasm.dll
+   (open the .dll, not the .exe)
+4. Expand Program and double click Main or Add to see the IL.
+No ildasm? Open the .dll in ILSpy (free) and choose "IL".

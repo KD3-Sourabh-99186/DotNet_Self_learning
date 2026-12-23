@@ -1,0 +1,4 @@
+Open the built .dll in ILDASM and look at Program.Main.
+Method calls:       call (static), callvirt (instance)
+Object creation:    newobj (objects), newarr (arrays), box (value type to object)
+Exception handling: .try, catch, finally, throw, leave / leave.s, endfinally
